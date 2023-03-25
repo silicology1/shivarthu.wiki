@@ -39,5 +39,5 @@ https://polkadot.js.org/docs/keyring/start/sign-verify/
  Then sign using anonymous account using the same password and verify that the account is yours.
 
  
-Than phala network smart contract links the two accounts. 
+Than phala network smart contract links the two accounts. Communication between shivarthu blockchain and phala contract can be done with XCM. 
  
